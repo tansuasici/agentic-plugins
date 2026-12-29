@@ -18,6 +18,21 @@ Then install any of them:
 | [Agentic Video Kit](https://agenticvideokit.tansuasici.com) | `/plugin install video-kit@tansuasici` | Editing your own video: ingest, select, cut, compose, render, QC |
 | [Agentic Playbook Kit](https://agenticplaybookkit.tansuasici.com) | `/plugin install playbook-kit@tansuasici` | Team standards: process, conventions, architecture, checklists |
 
+The marketplace also has [AgenticBoilerplate](https://github.com/tansuasici/AgenticBoilerplate),
+which sets up a new or existing project so that every coding agent works from
+the same rules. It can add the kits a project needs:
+
+```
+/plugin install agentic-boilerplate@tansuasici
+```
+
+It works in Codex too:
+
+```bash
+codex plugin marketplace add tansuasici/agentic-plugins
+codex plugin add agentic-boilerplate@tansuasici
+```
+
 Each kit lives in its own repository and is also published on npm, if you'd
 rather copy it into a project than run it as a plugin. Its README has the
 `npx` command.

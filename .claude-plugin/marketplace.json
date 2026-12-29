@@ -10,6 +10,21 @@
   },
   "plugins": [
     {
+      "name": "agentic-boilerplate",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tansuasici/AgenticBoilerplate.git"
+      },
+      "description": "Sets up a new or existing project so that Claude Code, Codex, Antigravity and other coding agents share one set of rules, filled in from the project itself.",
+      "author": {
+        "name": "tansuasici",
+        "url": "https://github.com/tansuasici"
+      },
+      "category": "workflow",
+      "homepage": "https://github.com/tansuasici/AgenticBoilerplate#readme",
+      "license": "MIT"
+    },
+    {
       "name": "code-kit",
       "source": {
         "source": "github",
