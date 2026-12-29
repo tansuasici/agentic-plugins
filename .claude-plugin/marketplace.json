@@ -88,7 +88,7 @@
       "name": "playbook-kit",
       "source": {
         "source": "github",
-        "repo": "tansuasici/claude-playbook-kit"
+        "repo": "tansuasici/agentic-playbook-kit"
       },
       "description": "An engineering playbook Claude reads by task: skills that load the right process, convention, architecture or checklist doc. No hooks.",
       "author": {
@@ -96,7 +96,7 @@
         "url": "https://github.com/tansuasici"
       },
       "category": "workflow",
-      "homepage": "https://claudeplaybookkit.tansuasici.com",
+      "homepage": "https://agenticplaybookkit.tansuasici.com",
       "license": "MIT"
     }
   ]
