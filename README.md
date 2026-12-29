@@ -1,6 +1,6 @@
 # tansuasici Claude Code plugins
 
-One marketplace for five discipline kits. Adding it installs nothing; you
+One marketplace for six discipline kits. Adding it installs nothing; you
 pick the kits you want.
 
 ```
@@ -16,6 +16,7 @@ Then install any of them:
 | [Claude Research Kit](https://clauderesearchkit.tansuasici.com) | `/plugin install research-kit@tansuasici` | Scholarly writing: evidence, draft, verify, cite |
 | [Claude Marketing Kit](https://claudemarketingkit.tansuasici.com) | `/plugin install marketing-kit@tansuasici` | Marketing your own product: research, position, create, gate, measure |
 | [Claude Video Kit](https://claudevideokit.tansuasici.com) | `/plugin install video-kit@tansuasici` | Editing your own video: ingest, select, cut, compose, render, QC |
+| [Claude Playbook Kit](https://claudeplaybookkit.tansuasici.com) | `/plugin install playbook-kit@tansuasici` | Team standards: process, conventions, architecture, checklists |
 
 Each kit lives in its own repository and is also published on npm
 (`npx @tansuasici/claude-<name>-kit init`) if you'd rather copy it into a
