@@ -27,8 +27,8 @@
     {
       "name": "code-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-code-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-code-kit.git"
       },
       "description": "Plan → Confirm → Implement → Verify discipline for software work: hooks, skills, review agents and a CLAUDE.md ruleset.",
       "author": {
@@ -42,8 +42,8 @@
     {
       "name": "design-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-design-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-design-kit.git"
       },
       "description": "Brief → Direction → Build → Audit for interface work: a DESIGN_MAP.md direction file, slop and motion hooks, design skills and review agents.",
       "author": {
@@ -57,8 +57,8 @@
     {
       "name": "research-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-research-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-research-kit.git"
       },
       "description": "Question → Evidence → Draft → Verify → Cite discipline for scholarly writing in LaTeX and BibTeX, with citation enforcement.",
       "author": {
@@ -72,8 +72,8 @@
     {
       "name": "marketing-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-marketing-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-marketing-kit.git"
       },
       "description": "Research → Position → Create → Gate → Measure for marketing your own product: a MARKETING_MAP.md evidence file, hooks that block unsourced social proof and gate publishing, skills and review agents.",
       "author": {
@@ -87,8 +87,8 @@
     {
       "name": "video-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-video-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-video-kit.git"
       },
       "description": "Ingest → Select → Cut → Compose → Render → QC for editing your own video: an EDIT_MAP.md, read-only source footage, a licence register and checked renders.",
       "author": {
@@ -102,8 +102,8 @@
     {
       "name": "playbook-kit",
       "source": {
-        "source": "github",
-        "repo": "tansuasici/agentic-playbook-kit"
+        "source": "url",
+        "url": "https://github.com/tansuasici/agentic-playbook-kit.git"
       },
       "description": "An engineering playbook Claude reads by task: skills that load the right process, convention, architecture or checklist doc. No hooks.",
       "author": {
