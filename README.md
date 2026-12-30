@@ -1,7 +1,9 @@
-# tansuasici Claude Code plugins
+# tansuasici plugins for Claude Code and Codex
 
 One marketplace for six discipline kits. Adding it installs nothing; you
 pick the kits you want.
+
+## Claude Code
 
 ```
 /plugin marketplace add tansuasici/agentic-plugins
@@ -26,12 +28,17 @@ the same rules. It can add the kits a project needs:
 /plugin install agentic-boilerplate@tansuasici
 ```
 
-It works in Codex too:
+## Codex
 
 ```bash
 codex plugin marketplace add tansuasici/agentic-plugins
-codex plugin add agentic-boilerplate@tansuasici
+codex plugin add code-kit@tansuasici
 ```
+
+The other names work the same way. `video-kit` installs too, but it has no
+skills that Codex can load yet.
+
+## Without a plugin
 
 Each kit lives in its own repository and is also published on npm, if you'd
 rather copy it into a project than run it as a plugin. Its README has the
